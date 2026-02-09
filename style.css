@@ -1,0 +1,12 @@
+body {
+  background-color: #7e7e7e;
+}
+
+.box {
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}

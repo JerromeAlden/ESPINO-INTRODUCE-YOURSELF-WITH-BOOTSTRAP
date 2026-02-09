@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>About Me</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-image: url('beautiful-nature-picture_042325282_304.jpg'); 
+             background-size: cover; 
+             background-repeat: no-repeat; 
+             background-position: center;
+             background-attachment: fixed;
+             background-color: black;
+             font-family: Verdana;">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="index.html">JerromeEspino</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navBar"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="navBar">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="music.html">Music</a></li>
+      <li class="nav-item"><a class="nav-link" href="hobbies.html">Hobbies</a></li>
+      <li class="nav-item"><a class="nav-link" href="places.html">Dream Places</a></li>
+
+    <form class="form-inline ml-3" id="searchForm">
+      <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" id="searchInput">
+      <button class="btn btn-outline-light my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <div style="background-color:#f0f0f0; padding:20px; border-radius:10px; text-align:center; font-size:1.2rem; font-weight:500;">
+  Get to know a few things about me in this website — from the music I love and the hobbies that keep me inspired, to the goals I’m chasing and the dream places I hope to visit.
+</div>
+</div>
+
+<script>
+  document.getElementById('searchForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const query = document.getElementById('searchInput').value.toLowerCase();
+    if (!query) {
+      alert('Please enter a search term.');
+      return;
+    }
+    if (query.includes('music')) alert('Go to the Music page!');
+    else if (query.includes('hobbies')) alert('Check out Hobbies!');
+    else if (query.includes('goals')) alert('View your Goals!');
+    else if (query.includes('places')) alert('Dream Places await!');
+    else alert('No results found for "' + query + '".');
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
